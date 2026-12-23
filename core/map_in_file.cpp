@@ -30,7 +30,7 @@ MindMap load_map(const std::string& filename) {
             std::string tag;
             Node node;
             iss >> tag >> node.id >> node.parent_id >> node.x >> node.y;
-            if (tag != "NODE" || iss.fail()) throw std::runtime_error("«некорректная строка узла");
+            if (tag != "NODE" || iss.fail()) throw std::runtime_error("некорректная строка узла");
             iss >> std::ws; // сдвигает поток чтения если есть пробелы или всякая такая муть
             std::getline(iss, node.text); // тут только так иначе только одно слово читает а не весь текст
             nodes.push_back(node);
