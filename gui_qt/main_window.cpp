@@ -48,7 +48,7 @@ void MainWindow::onAddNode() {
             int childCount = 0;
             for (int i = 0; i < nodes.size(); ++i) {
                 if (nodes[i].parent_id == parentId)
-                    ++childCount;
+                    childCount++;
             }
             int x = nodes[parentFind].x + 140;
             int y = nodes[parentFind].y + 50 * childCount;
