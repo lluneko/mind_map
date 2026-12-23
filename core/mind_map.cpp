@@ -73,8 +73,7 @@ void MindMap::remove_node(int id) {
 }
 
 void MindMap::set_text(int id, std::string text) {
-    auto p = nodes.find(id);
-    if (p == nodes.end()) throw std::out_of_range("узел не найден");
+    if (nodes.find(id) == nodes.end()) throw std::out_of_range("узел не найден");
     if (text.empty()) throw std::invalid_argument("текст узла пустой");
     nodes.at(id).text = text;
 }
