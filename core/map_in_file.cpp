@@ -36,5 +36,5 @@ MindMap load_map(const std::string& filename) {
             nodes.push_back(node);
         }
     }
-    return MindMap::from_nodes(std::move(nodes));
+    return MindMap::from_nodes(nodes);
 }
